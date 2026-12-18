@@ -358,6 +358,7 @@ def heatmap3d():
 def footer():
     body = f"""
 <defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="{BLUE2}"/><stop offset="1" stop-color="{TEAL}"/></linearGradient></defs>
+<rect width="{W}" height="130" rx="14" fill="{PANEL}"/>
 <path fill="url(#w)" fill-opacity=".35" d="M0 80 Q220 50 440 80 T880 80 V130 H0Z"><animate attributeName="d" dur="8s" repeatCount="indefinite"
  values="M0 80 Q220 50 440 80 T880 80 V130 H0Z;M0 80 Q220 110 440 80 T880 80 V130 H0Z;M0 80 Q220 50 440 80 T880 80 V130 H0Z"/></path>
 <path fill="url(#w)" fill-opacity=".6" d="M0 100 Q220 120 440 100 T880 100 V130 H0Z"><animate attributeName="d" dur="6s" repeatCount="indefinite"
