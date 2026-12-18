@@ -1,69 +1,96 @@
 <div align="center">
-  <a href="https://www.linkedin.com/in/davi-tase-60009b20b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BtEUndjjvREaqWCmzBaZcMA%3D%3D" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
+
+<img src="profile/header.svg" width="100%" alt="Davi Tase, desenvolvedor mobile em Flutter e Dart" />
+
+<sub><b>Português</b> · <a href="README.en.md">English</a></sub>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/davitase/"><img src="https://img.shields.io/badge/LINKEDIN-0f141b?style=for-the-badge&logo=linkedin&logoColor=54c5f8" alt="LinkedIn" /></a>
+<a href="https://github.com/tasedavi-droid/tasedavi-droid/raw/main/curriculo-davi-tase.pdf"><img src="https://img.shields.io/badge/CURRÍCULO%20PT-54c5f8?style=for-the-badge&logo=readdotcv&logoColor=0a0d12" alt="Baixar currículo em português" /></a>
+<a href="https://github.com/tasedavi-droid/tasedavi-droid/raw/main/resume-davi-tase.pdf"><img src="https://img.shields.io/badge/RESUME%20EN-2dd4bf?style=for-the-badge&logo=readdotcv&logoColor=0a0d12" alt="Download resume in English" /></a>
+
 </div>
 
-###
+## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
-<h1 align="center">👨‍💻 Davi Ferreira Tase</h1>
+<p align="center">
+  <img src="profile/about-card.svg" width="880" alt="Sobre mim" />
+</p>
 
-###
+## <img src="profile/title-trajetoria.svg" width="880" alt="02 / Trajetória" />
 
-<p align="center">Sistemas de Informação</p>
+<p align="center">
+  <img src="profile/trajetoria.svg" width="880" alt="Desenvolvedor Mobile na Asimov Jr., trainee na Asimov Jr., Agente de Inovação no Centro de Empreendedorismo UNIFEI e Sistemas de Informação na UNIFEI" />
+</p>
 
-###
+## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
 
-<h1 align="left">Hey there👋</h1>
+<p align="center">
+  <a href="https://github.com/tasedavi-droid/Asi-Obra"><img src="profile/project-asiobra.svg" width="49%" alt="Asi&amp;Obra: Estoque de loja de materiais de construção: produtos, lotes e baixas em tempo real, com três níveis de acesso." /></a>
+  <a href="https://github.com/tasedavi-droid/AsiCity"><img src="profile/project-asicity.svg" width="49%" alt="AsiCity: Ouvidoria urbana: o morador reporta problemas da cidade e os outros curtem, comentam e conversam em chats por report." /></a>
+  <a href="https://github.com/tasedavi-droid/AsiCOFFEE"><img src="profile/project-asicoffee.svg" width="49%" alt="AsiCoffee: Cardápio de cafeteria em duas versões: uma num arquivo só e outra em camadas com Riverpod, busca, filtros e cadastro com foto." /></a>
+  <a href="https://github.com/tasedavi-droid/trabalho-algoritmos"><img src="profile/project-rubronegra.svg" width="49%" alt="Árvore Rubro-Negra: Trabalho de Algoritmos e Programação I em dupla: árvore rubro-negra em C com testes, experimentos e medição de desempenho." /></a>
+</p>
 
-###
+## <img src="profile/title-building.svg" width="880" alt="04 / Em construção" />
 
-<p align="left">Olá! Sou aluno de Sistemas de Informação na UNIFEI e atualmente foco meus estudos no desenvolvimento mobile utilizando o ecossistema Flutter e Dart. Busco criar soluções robustas e escaláveis, explorando desde integrações com Firebase e APIs REST até o uso de recursos nativos e mapas.<br><br>Minha trajetória passa também pelo Centro de Empreendedorismo, onde trago uma forte bagagem em Gestão de Pessoas, onde desenvolvi habilidades de liderança, organização de fluxos no Notion e coordenação de processos em equipe. Acredito que a tecnologia atinge seu potencial máximo quando aliada a uma gestão eficiente e humana, e busco aplicar essa visão sistêmica em cada projeto que desenvolvo.<br><br>Com este perfil, tenho como objetivo compartilhar meus projetos autorais e registrar minha evolução técnica. Estou em constante busca por novos desafios no mundo da tecnologia e inovação.</p>
+<p align="center">
+  <img src="profile/project-futlike.svg" width="49%" alt="FutLike: App em desenvolvimento na Asimov Jr., onde coordeno o projeto e o contato com o cliente." />
+  <img src="profile/project-unifeimais.svg" width="49%" alt="UNIFEI+: App para a Universidade Federal de Itajubá, onde também estudo." />
+  <img src="profile/project-diavicon.svg" width="49%" alt="DIAVICON: App de obras em que participei: implementei o módulo de RDO (Relatório Diário de Obra) com importação do histórico." />
+</p>
 
-###
+<p align="center"><sub>Projetos da Asimov Jr., com repositórios privados.</sub></p>
 
-<h2 align="left">🛠️ Language and tools</h2>
+## <img src="profile/title-stack.svg" width="880" alt="05 / Tecnologias" />
 
-###
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,python,c,androidstudio,git,github,githubactions,figma,notion,vscode&theme=dark&perline=13" alt="Flutter, Dart, Firebase, Supabase, Python, C, Android Studio, Git, GitHub, GitHub Actions, Figma, Notion e VS Code" />
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" height="40" alt="gradle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
+◆ **LINGUAGENS**<br>
+<kbd>Dart</kbd> <kbd>Python</kbd> <kbd>C</kbd>
 
-###
+◆ **MOBILE**<br>
+<kbd>Flutter</kbd> <kbd>Android</kbd> <kbd>iOS</kbd> <kbd>Provider</kbd> <kbd>Riverpod</kbd> <kbd>Material 3</kbd>
 
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=random"  />
-</div>
+◆ **BACKEND E DADOS**<br>
+<kbd>Firebase Auth</kbd> <kbd>Firestore</kbd> <kbd>Cloud Messaging</kbd> <kbd>Supabase</kbd> <kbd>APIs REST</kbd>
 
-###
+◆ **FERRAMENTAS**<br>
+<kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>Figma</kbd> <kbd>Notion</kbd> <kbd>VS Code</kbd> <kbd>Android Studio</kbd>
+
+◆ **PRÁTICAS**<br>
+<kbd>Code review</kbd> <kbd>Scrum</kbd> <kbd>Kanban</kbd>
+
+## <img src="profile/title-stats.svg" width="880" alt="06 / Atividade" />
+
+<p align="center">
+  <img src="profile/stats.svg" width="880" alt="Estatísticas públicas do GitHub" />
+</p>
+<p align="center">
+  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
+</p>
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+</p>
+
+## <img src="profile/title-contact.svg" width="880" alt="07 / Contato" />
+
+<p align="center"><i>Aberto a estágio remoto em mobile ou backend, projetos e boas conversas sobre tecnologia.</i></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/davitase/">LinkedIn</a> ·
+  <a href="mailto:tase.davi@gmail.com">E-mail</a> ·
+  <a href="https://github.com/tasedavi-droid/tasedavi-droid/raw/main/curriculo-davi-tase.pdf">Currículo</a> ·
+  <a href="https://github.com/tasedavi-droid/tasedavi-droid/raw/main/resume-davi-tase.pdf">Resume</a> ·
+  <a href="https://github.com/tasedavi-droid?tab=repositories">Repositórios</a>
+</p>
+
+<p align="center">
+  <img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
+</p>

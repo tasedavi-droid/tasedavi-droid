@@ -1,0 +1,328 @@
+{
+  "name": "Davi Tase",
+  "user": "davi",
+  "location": "Itajubá, MG",
+  "subtitle": "SISTEMAS DE INFORMAÇÃO · UNIFEI  /  MOBILE DEV · ASIMOV JR.",
+  "tags": [
+    "FLUTTER",
+    "DART",
+    "FIREBASE",
+    "SUPABASE"
+  ],
+  "about": "Estudante de Sistemas de Informação na UNIFEI e desenvolvedor mobile na Asimov Jr. Faço apps Android e iOS em Flutter, do planejamento à entrega, com Firebase, Supabase e APIs REST. Antes do código, passei pela gestão de pessoas no Centro de Empreendedorismo, e isso ficou: gosto de projeto bem organizado e de conversar com quem vai usar o app.",
+  "about_facts": [
+    [
+      "foco",
+      "mobile · Flutter e Dart"
+    ],
+    [
+      "backend",
+      "Firebase · Supabase · APIs REST"
+    ],
+    [
+      "idiomas",
+      "português · inglês fluente"
+    ],
+    [
+      "buscando",
+      "estágio remoto em mobile ou backend"
+    ]
+  ],
+  "timeline": [
+    [
+      "03/2026 – atual",
+      "Desenvolvedor Mobile",
+      "Asimov Jr.",
+      "Apps Flutter do planejamento à entrega, Firebase e Supabase, code review e reuniões com cliente."
+    ],
+    [
+      "11/2025 – 03/2026",
+      "Trainee de Desenvolvimento Mobile",
+      "Asimov Jr.",
+      "Capacitações de Git, requisitos e Flutter. Projeto final em equipe: Asi&Obra."
+    ],
+    [
+      "04/2025 – 11/2025",
+      "Agente de Inovação · Gestão de Pessoas",
+      "Centro de Empreendedorismo UNIFEI",
+      "Playbooks no Notion, logística de hackathons e do Startup Weekend Smart Cities."
+    ],
+    [
+      "08/2025 – 12/2028",
+      "Sistemas de Informação",
+      "UNIFEI",
+      "Bacharelado, turno noturno. Antes cursei parte de Engenharia Hídrica."
+    ]
+  ],
+  "projects": [
+    {
+      "id": "asiobra",
+      "name": "Asi&Obra",
+      "category": "ESTOQUE · MOBILE · FIREBASE",
+      "desc": "Estoque de loja de materiais de construção: produtos, lotes e baixas em tempo real, com três níveis de acesso.",
+      "tags": [
+        "Flutter",
+        "Firebase",
+        "Provider"
+      ],
+      "badge": "PÚBLICO",
+      "accent": "blue",
+      "url": "https://github.com/tasedavi-droid/Asi-Obra"
+    },
+    {
+      "id": "asicity",
+      "name": "AsiCity",
+      "category": "CIDADANIA · MOBILE · TEMPO REAL",
+      "desc": "Ouvidoria urbana: o morador reporta problemas da cidade e os outros curtem, comentam e conversam em chats por report.",
+      "tags": [
+        "Flutter",
+        "Firestore",
+        "Auth"
+      ],
+      "badge": "PÚBLICO",
+      "accent": "teal",
+      "url": "https://github.com/tasedavi-droid/AsiCity"
+    },
+    {
+      "id": "asicoffee",
+      "name": "AsiCoffee",
+      "category": "CARDÁPIO · MOBILE · ESTADO",
+      "desc": "Cardápio de cafeteria em duas versões: uma num arquivo só e outra em camadas com Riverpod, busca, filtros e cadastro com foto.",
+      "tags": [
+        "Flutter",
+        "Riverpod",
+        "Material 3"
+      ],
+      "badge": "PÚBLICO",
+      "accent": "gold",
+      "url": "https://github.com/tasedavi-droid/AsiCOFFEE"
+    },
+    {
+      "id": "rubronegra",
+      "name": "Árvore Rubro-Negra",
+      "category": "ALGORITMOS · C · FACULDADE",
+      "desc": "Trabalho de Algoritmos e Programação I em dupla: árvore rubro-negra em C com testes, experimentos e medição de desempenho.",
+      "tags": [
+        "C",
+        "Makefile",
+        "Estruturas de dados"
+      ],
+      "badge": "PÚBLICO",
+      "accent": "pink",
+      "url": "https://github.com/tasedavi-droid/trabalho-algoritmos"
+    }
+  ],
+  "building": [
+    {
+      "id": "futlike",
+      "name": "FutLike",
+      "category": "ASIMOV JR. · GERENTE",
+      "desc": "App em desenvolvimento na Asimov Jr., onde coordeno o projeto e o contato com o cliente.",
+      "tags": [
+        "Flutter",
+        "Gestão"
+      ],
+      "badge": "EM ANDAMENTO",
+      "accent": "blue"
+    },
+    {
+      "id": "unifeimais",
+      "name": "UNIFEI+",
+      "category": "ASIMOV JR. · UNIVERSIDADE",
+      "desc": "App para a Universidade Federal de Itajubá, onde também estudo.",
+      "tags": [
+        "Flutter",
+        "Mobile"
+      ],
+      "badge": "EM ANDAMENTO",
+      "accent": "teal"
+    },
+    {
+      "id": "diavicon",
+      "name": "DIAVICON",
+      "category": "ASIMOV JR. · OBRAS",
+      "desc": "App de obras em que participei: implementei o módulo de RDO (Relatório Diário de Obra) com importação do histórico.",
+      "tags": [
+        "Flutter",
+        "Supabase"
+      ],
+      "badge": "PARTICIPEI",
+      "accent": "gold"
+    }
+  ],
+  "stack": {
+    "LINGUAGENS": [
+      "Dart",
+      "Python",
+      "C"
+    ],
+    "MOBILE": [
+      "Flutter",
+      "Android",
+      "iOS",
+      "Provider",
+      "Riverpod",
+      "Material 3"
+    ],
+    "BACKEND E DADOS": [
+      "Firebase Auth",
+      "Firestore",
+      "Cloud Messaging",
+      "Supabase",
+      "APIs REST"
+    ],
+    "FERRAMENTAS": [
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "Figma",
+      "Notion",
+      "VS Code",
+      "Android Studio"
+    ],
+    "PRÁTICAS": [
+      "Code review",
+      "Scrum",
+      "Kanban"
+    ]
+  },
+  "en": {
+    "subtitle": "INFORMATION SYSTEMS · UNIFEI  /  MOBILE DEV · ASIMOV JR.",
+    "location": "Itajubá, Brazil",
+    "about": "Information Systems student at UNIFEI and mobile developer at Asimov Jr., a junior enterprise. I build Android and iOS apps in Flutter, from planning to delivery, with Firebase, Supabase and REST APIs. Before writing code I worked in people management at the university's Entrepreneurship Center, and it stuck: I like well organized projects and talking to the people who will use the app.",
+    "about_facts": [
+      [
+        "focus",
+        "mobile · Flutter and Dart"
+      ],
+      [
+        "backend",
+        "Firebase · Supabase · REST APIs"
+      ],
+      [
+        "languages",
+        "Portuguese · fluent English"
+      ],
+      [
+        "looking for",
+        "remote internship, mobile or backend"
+      ]
+    ],
+    "timeline": [
+      [
+        "Mar 2026 – now",
+        "Mobile Developer",
+        "Asimov Jr.",
+        "Flutter apps from planning to delivery, Firebase and Supabase, code review and client meetings."
+      ],
+      [
+        "Nov 2025 – Mar 2026",
+        "Mobile Development Trainee",
+        "Asimov Jr.",
+        "Training in Git, requirements and Flutter. Team final project: Asi&Obra."
+      ],
+      [
+        "Apr 2025 – Nov 2025",
+        "Innovation Agent · People Management",
+        "UNIFEI Entrepreneurship Center",
+        "Process playbooks in Notion, logistics for hackathons and Startup Weekend Smart Cities."
+      ],
+      [
+        "Aug 2025 – Dec 2028",
+        "B.S. in Information Systems",
+        "UNIFEI",
+        "Night program. Before that I took part of a Water Resources Engineering degree."
+      ]
+    ],
+    "projects": {
+      "asiobra": {
+        "category": "INVENTORY · MOBILE · FIREBASE",
+        "desc": "Inventory for a construction materials store: products, batches and stock outputs in real time, with three access levels.",
+        "badge": "PUBLIC"
+      },
+      "asicity": {
+        "category": "CIVIC · MOBILE · REAL TIME",
+        "desc": "City ombudsman app: residents report problems in town and others like, comment and chat about each report.",
+        "badge": "PUBLIC"
+      },
+      "asicoffee": {
+        "category": "MENU · MOBILE · STATE",
+        "desc": "Coffee shop menu in two versions: one in a single file and a layered one with Riverpod, search, filters and photo upload.",
+        "badge": "PUBLIC",
+        "tags": [
+          "Flutter",
+          "Riverpod",
+          "Material 3"
+        ]
+      },
+      "rubronegra": {
+        "name": "Red-Black Tree",
+        "category": "ALGORITHMS · C · UNIVERSITY",
+        "desc": "Algorithms and Programming I course project, in pairs: a red-black tree in C with tests, experiments and benchmarks.",
+        "badge": "PUBLIC",
+        "tags": [
+          "C",
+          "Makefile",
+          "Data structures"
+        ]
+      }
+    },
+    "building": {
+      "futlike": {
+        "category": "ASIMOV JR. · PROJECT MANAGER",
+        "desc": "App in development at Asimov Jr., where I manage the project and the client relationship.",
+        "badge": "IN PROGRESS",
+        "tags": [
+          "Flutter",
+          "Management"
+        ]
+      },
+      "unifeimais": {
+        "category": "ASIMOV JR. · UNIVERSITY",
+        "desc": "App for the Federal University of Itajubá, where I also study.",
+        "badge": "IN PROGRESS"
+      },
+      "diavicon": {
+        "category": "ASIMOV JR. · CONSTRUCTION",
+        "desc": "Construction app I worked on: I built the daily site report (RDO) module, including history import.",
+        "badge": "CONTRIBUTED"
+      }
+    },
+    "stack": {
+      "LANGUAGES": [
+        "Dart",
+        "Python",
+        "C"
+      ],
+      "MOBILE": [
+        "Flutter",
+        "Android",
+        "iOS",
+        "Provider",
+        "Riverpod",
+        "Material 3"
+      ],
+      "BACKEND AND DATA": [
+        "Firebase Auth",
+        "Firestore",
+        "Cloud Messaging",
+        "Supabase",
+        "REST APIs"
+      ],
+      "TOOLS": [
+        "Git",
+        "GitHub",
+        "GitHub Actions",
+        "Figma",
+        "Notion",
+        "VS Code",
+        "Android Studio"
+      ],
+      "PRACTICES": [
+        "Code review",
+        "Scrum",
+        "Kanban"
+      ]
+    }
+  }
+}
